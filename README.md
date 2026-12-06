@@ -10,7 +10,7 @@
    - 当插件内置代理未启用时，支持自动回退读取环境变量代理（`HTTPS_PROXY` / `HTTP_PROXY` / `NO_PROXY`），避免 `oauth2.googleapis.com` 强制直连导致切号或刷新 Token 超时。
 
 ## 安装与使用
-
+因为本人特别喜欢这个版本的UI，就特此保留，然后跟着上游修复了对应的一些bug
 1. 前往本仓库右侧 [**Releases**](https://github.com/Xuhang0607/antigravity-context-viewer-0.9.2-fix/releases) 下载 `antigravity-context-viewer_0.9.2_windows_amd64_patched.zip`。
 2. 解压后，**双击运行 `install.bat`**（或在终端运行 `node cli.js install`）即可完成安装。
 3. 安装完成后直接**正常启动 Antigravity** 即可（兼容直连、TUN 模式 VPN、插件内置“免 TUN 网络直连”代理、或 `HTTP_PROXY` / `HTTPS_PROXY` 环境变量代理）。
